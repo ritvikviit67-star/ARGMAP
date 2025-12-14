@@ -1,0 +1,8 @@
+{
+  "extends": "../../config/tsconfig.react.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "types": ["vite/client", "vitest/globals"]
+  },
+  "include": ["src", "vite.config.ts"]
+}
